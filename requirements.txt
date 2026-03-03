@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+twilio
+langchain
+langgraph
+langchain-google-genai
+python-dotenv
+pydantic
+sqlalchemy
+psycopg2-binary
+python-multipart 

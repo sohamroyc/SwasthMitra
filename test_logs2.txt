@@ -1,0 +1,9 @@
+Received message from +1234567890: 
+Location received: {'lat': 22.5726, 'lon': 88.3639}
+200
+<?xml version="1.0" encoding="UTF-8"?><Response><Message>Hello! I'm MediBot, your first aid assistant.
+
+Please tell me:
+*   What happened?
+*   Who needs help?
+*   What are the symptoms?</Message></Response>
